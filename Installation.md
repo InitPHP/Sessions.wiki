@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| PHP | `^8.1` (tested on 8.1 – 8.4) |
+| PHP | `^8.2` (tested on 8.2 – 8.5) |
 | Core extensions | None |
 | Adapter extensions | Depends on the adapter you choose — see below |
 
@@ -66,12 +66,12 @@ sure your script requires `vendor/autoload.php` before using `Session`.
 
 Every pull request runs the test matrix against:
 
-- PHP 8.1 (also with lowest dependencies)
-- PHP 8.2
+- PHP 8.2 (also with lowest dependencies)
 - PHP 8.3
 - PHP 8.4
+- PHP 8.5
 
-Static analysis (PHPStan level 8) and coding-style (PSR-12) checks run on every
+Static analysis (PHPStan level 8) and coding-style (PER-CS) checks run on every
 PR as well. If you hit a regression on a supported version, please
 [file an issue](https://github.com/InitPHP/Sessions/issues/new) and include the
 output of `php -v`.
